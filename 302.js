@@ -203,7 +203,7 @@ const start = async () => {
     setInterval(fetchAndParseM3u, CACHE_CONFIG.INTERVAL_MS);
     setInterval(cleanupStaleChannels, CACHE_CONFIG.CLEANUP_INTERVAL_MS);
 
-    const port = process.env.PORT || 8321;
+    const port = process.env.PORT || 8080;
     await fastify.listen({ port: parseInt(port, 10), host: '0.0.0.0' });
     console.log(`🚀 服务已在端口 ${port} 成功启动...`);
   } catch (err) {
