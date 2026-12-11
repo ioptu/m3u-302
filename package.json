@@ -1,0 +1,11 @@
+{
+  "name": "m3u-302-redirect",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node 302.js"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0"
+  }
+}
